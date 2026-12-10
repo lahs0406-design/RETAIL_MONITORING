@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-09T05:36:24.089Z",
+  "generatedAt": "2026-12-10T09:31:04.195Z",
   "windowDays": 365,
   "warnings": [
     "oliveyoung: \"씨제이올리브영\"(corp_code 00429870)로 부분일치 매칭됨 — 확인 필요."
@@ -3213,6 +3213,28 @@
       }
     ],
     "starfield": [
+      {
+        "id": "20261210000340",
+        "type": "etc",
+        "important": false,
+        "title": "특수관계인에대한자산양도",
+        "submitter": "신세계프라퍼티",
+        "date": "2026-12-10",
+        "originUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000340",
+        "summary": null,
+        "originExcerpt": null
+      },
+      {
+        "id": "20261210000334",
+        "type": "etc",
+        "important": false,
+        "title": "특수관계인에대한주식의처분",
+        "submitter": "신세계프라퍼티",
+        "date": "2026-12-10",
+        "originUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261210000334",
+        "summary": null,
+        "originExcerpt": null
+      },
       {
         "id": "20261130001275",
         "type": "etc",
