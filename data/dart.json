@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-10T09:31:04.195Z",
+  "generatedAt": "2026-12-11T10:52:28.988Z",
   "windowDays": 365,
   "warnings": [
     "oliveyoung: \"씨제이올리브영\"(corp_code 00429870)로 부분일치 매칭됨 — 확인 필요."
@@ -3195,6 +3195,17 @@
       }
     ],
     "ikea": [
+      {
+        "id": "20261211000217",
+        "type": "etc",
+        "important": false,
+        "title": "감사보고서 (2026.08)",
+        "submitter": "삼정회계법인",
+        "date": "2026-12-11",
+        "originUrl": "https://dart.fss.or.kr/dsaf001/main.do?rcpNo=20261211000217",
+        "summary": null,
+        "originExcerpt": null
+      },
       {
         "id": "20251212000322",
         "type": "etc",
