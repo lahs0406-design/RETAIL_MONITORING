@@ -1,48 +1,48 @@
 {
-  "generatedAt": "2026-12-19T00:12:54.036Z",
+  "generatedAt": "2026-12-19T23:47:39.999Z",
   "windowDays": 60,
   "stores": {
     "hd-yeouido": [
       {
-        "title": "\"특별한 날 입는 옷\"…제니·장원영 입던 '그 브랜드' 다시 韓 온다",
+        "title": "[MZ트렌드] 퍼프에서 노천탕까지…청년 일상 파고든 '치이카와' 세계관",
+        "link": "https://www.youthdaily.co.kr/news/article.html?no=231403",
+        "source": "youthdaily.co.kr",
+        "pubDate": "Sun, 20 Dec 2026 08:02:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "[광주 백화점 대전] 신세계도 2029년 개점 목표…현대와 격돌",
+        "link": "https://news.dealsitetv.com/articles/180142",
+        "source": "news.dealsitetv.com",
+        "pubDate": "Sun, 20 Dec 2026 08:02:00 +0900",
+        "category": "open"
+      },
+      {
+        "title": "진주·삼부·광장 등 여의도 재건축 아파트 속도...현대건설·GS건설 관...",
+        "link": "https://www.theguru.co.kr/news/article.html?no=111157",
+        "source": "theguru.co.kr",
+        "pubDate": "Sun, 20 Dec 2026 00:02:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "\"제니·장원영 입던 브랜드 한국 상륙\"…팝업 오픈에 '들썩'",
+        "link": "http://www.wowtv.co.kr/NewsCenter/News/Read?articleId=A202612190046&t=NN",
+        "source": "wowtv.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 18:07:00 +0900",
+        "category": "open"
+      },
+      {
+        "title": "2030은 쇼핑몰, 40대부턴 병원…연령별 올해 가장 많이 찾은 곳은",
+        "link": "https://www.newsis.com/view/NISX20261218_0003915326",
+        "source": "newsis.com",
+        "pubDate": "Sat, 19 Dec 2026 10:00:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "\"제니·장원영 입던 그 옷 한국에 뜬다\"…벌써부터 들썩",
         "link": "https://www.hankyung.com/article/202612188781g",
         "source": "hankyung.com",
         "pubDate": "Sat, 19 Dec 2026 09:01:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "[주말 장보기] 이마트 방어회 반값·롯데마트 한우 50% 할인…크리스마...",
-        "link": "https://www.kizmom.com/news/articleView.html?idxno=114745",
-        "source": "kizmom.com",
-        "pubDate": "Sat, 19 Dec 2026 08:34:00 +0900",
-        "category": "sale"
-      },
-      {
-        "title": "방어회 1만9900원·한우 등심 반값…크리스마스 장보기 어디서?",
-        "link": "https://www.segye.com/newsView/20261219502288?OutUrl=naver",
-        "source": "segye.com",
-        "pubDate": "Sat, 19 Dec 2026 08:12:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "캐릭터 굿즈부터 겨울 아우터까지…'성탄절' 수요 공략[주말쇼핑포인트...",
-        "link": "https://www.news1.kr/industry/distribution/6391871",
-        "source": "news1.kr",
-        "pubDate": "Sat, 19 Dec 2026 07:00:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "[이번주뭘살까] 유통가, 연말기념 캐릭터 팝업…홈파티 기획전",
-        "link": "https://www.yna.co.kr/view/AKR20261218058300030?input=1195m",
-        "source": "yna.co.kr",
-        "pubDate": "Sat, 19 Dec 2026 07:00:00 +0900",
-        "category": "popup"
-      },
-      {
-        "title": "\"명화 입은 미피부터 반값 한우까지\"…크리스마스 준비해볼까[위클리 쇼...",
-        "link": "https://www.newsis.com/view/NISX20261218_0003915185",
-        "source": "newsis.com",
-        "pubDate": "Sat, 19 Dec 2026 07:00:00 +0900",
         "category": "etc"
       }
     ],
@@ -145,6 +145,13 @@
     ],
     "hd-mokdong": [
       {
+        "title": "'10억→3억원' 문턱 낮춘 증권사 WM…소비자보호는 그대로",
+        "link": "https://www.sentv.co.kr/article/view/sentv202612180127",
+        "source": "sentv.co.kr",
+        "pubDate": "Sun, 20 Dec 2026 08:02:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "쿼드쎄라, 더현대 서울 팝업스토어 오픈…오프라인 고객 접점 확대",
         "link": "http://www.segyebiz.com/newsView/20261218509018?OutUrl=naver",
         "source": "segyebiz.com",
@@ -177,13 +184,6 @@
         "link": "https://www.newsq.co.kr/news/articleView.html?idxno=501362",
         "source": "newsq.co.kr",
         "pubDate": "Thu, 17 Dec 2026 09:08:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "[패밀리오피스 고객을 잡아라⑤] 하나증권 'THE H1 W' 쇼핑하던 곳에서 ...",
-        "link": "https://www.businesspost.co.kr/BP?command=article_view&num=454560",
-        "source": "businesspost.co.kr",
-        "pubDate": "Thu, 17 Dec 2026 08:30:00 +0900",
         "category": "etc"
       }
     ],
@@ -233,45 +233,45 @@
     ],
     "ss-gangnam": [
       {
-        "title": "명품백 대신 아기띠?…590만원짜리 아기띠 뭐길래 [이혜리의 맘대로 산...",
-        "link": "https://economist.co.kr/article/view/ecn202612160032",
-        "source": "economist.co.kr",
-        "pubDate": "Sat, 19 Dec 2026 09:01:00 +0900",
+        "title": "'4조 경쟁' 밀린 롯데百…본점은 3위 탈환할까",
+        "link": "http://www.inews24.com/view/2039166",
+        "source": "inews24.com",
+        "pubDate": "Sun, 20 Dec 2026 07:01:00 +0900",
         "category": "etc"
       },
       {
-        "title": "[주간브리핑] 與, '국민 배당' 꺼내들었다…은행권, '대출금리 인상'에...",
-        "link": "http://www.srtimes.kr/news/articleView.html?idxno=220783",
-        "source": "srtimes.kr",
-        "pubDate": "Sat, 19 Dec 2026 08:50:00 +0900",
+        "title": "포르쉐 축제에 1만5000명…아이돌 덕질 뺨치는 車 팬덤 시대",
+        "link": "https://www.joongang.co.kr/article/25489082",
+        "source": "joongang.co.kr",
+        "pubDate": "Sun, 20 Dec 2026 06:01:00 +0900",
         "category": "etc"
       },
       {
-        "title": "수지도 장원영도 입었다…품절된 200만원대 ‘꽃 카디건’[누구템]",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=01685926645680160&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "edaily.co.kr",
-        "pubDate": "Sat, 19 Dec 2026 08:05:00 +0900",
+        "title": "[직썰 2026 결산] 내수 부진 넘는 식품업계…'디저트 유행·해외 확장' 승...",
+        "link": "https://www.ziksir.com/news/articleView.html?idxno=157547",
+        "source": "ziksir.com",
+        "pubDate": "Sun, 20 Dec 2026 06:00:00 +0900",
         "category": "etc"
       },
       {
-        "title": "[주간유통잇슈] 신세계 강남점 4조 돌파…쿠팡CFS 퇴직금 미지급 혐의 1...",
-        "link": "https://www.shinailbo.co.kr/news/articleView.html?idxno=5096639",
-        "source": "shinailbo.co.kr",
-        "pubDate": "Sat, 19 Dec 2026 08:00:00 +0900",
+        "title": "동지에 팥죽만 먹나요? 서울 팥죽·팥 디저트 맛집 12곳",
+        "link": "https://www.harpersbazaar.co.kr/article/1914979",
+        "source": "harpersbazaar.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 20:58:00 +0900",
         "category": "etc"
       },
       {
-        "title": "온라인에 밀린 오프라인 유통…생존 키워드는 '집객력'",
-        "link": "https://www.newsis.com/view/NISX20261218_0003914910",
-        "source": "newsis.com",
-        "pubDate": "Sat, 19 Dec 2026 04:00:00 +0900",
+        "title": "하루 평균 114억원···신세계 강남점 '4조 시대' 연 정유경의 전략",
+        "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262523",
+        "source": "womaneconomy.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 17:34:00 +0900",
         "category": "etc"
       },
       {
-        "title": "알스퀘어, 리테일 자산 가치 좌우하는 핵심 변수로 집객력 지목",
-        "link": "https://www.lawissue.co.kr/view.php?ud=202612181827179733204ead0791_12",
-        "source": "lawissue.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 18:30:00 +0900",
+        "title": "K백화점 100년…강남에 나타난 세계 최대 백화점",
+        "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/18/0029",
+        "source": "news.bizwatch.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900",
         "category": "etc"
       }
     ],
@@ -285,6 +285,13 @@
       }
     ],
     "hd-apgujeong": [
+      {
+        "title": "K백화점 100년…강남에 나타난 세계 최대 백화점",
+        "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/18/0029",
+        "source": "news.bizwatch.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900",
+        "category": "etc"
+      },
       {
         "title": "센느파리, 컬리푸드페스타 메인 브랜드 선정",
         "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284177",
@@ -307,28 +314,28 @@
         "category": "etc"
       },
       {
-        "title": "이성훈 셰프, 디저트 브랜드 ‘TEA라미수’ 출범",
-        "link": "https://www.sentv.co.kr/article/view/sentv202612170174",
-        "source": "sentv.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 10:32:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "이성훈 셰프, 디저트 브랜드 ‘TEA라미수’ 론칭…더현대 서울·현대백...",
-        "link": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500260?wlog_tag3=naver",
-        "source": "seoul.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 10:32:00 +0900",
-        "category": "etc"
-      },
-      {
         "title": "이성훈 셰프 디저트 브랜드 'TEA라미수', 더현대 서울서 연말 팝업스토...",
         "link": "http://www.beyondpost.co.kr/view.php?ud=20261217154001822637600e7ec7_30",
         "source": "beyondpost.co.kr",
         "pubDate": "Fri, 18 Dec 2026 10:32:00 +0900",
         "category": "popup"
+      },
+      {
+        "title": "이성훈 셰프, 디저트 브랜드 ‘TEA라미수’ 출범",
+        "link": "https://www.sentv.co.kr/article/view/sentv202612170174",
+        "source": "sentv.co.kr",
+        "pubDate": "Fri, 18 Dec 2026 10:32:00 +0900",
+        "category": "etc"
       }
     ],
     "hd-muyeok": [
+      {
+        "title": "\"쇼윈도 하나 보려고 우르르\"…뉴욕 크리스마스 거리의 상징 '메이시스...",
+        "link": "https://view.asiae.co.kr/article/2026121800541013962",
+        "source": "view.asiae.co.kr",
+        "pubDate": "Sun, 20 Dec 2026 07:43:00 +0900",
+        "category": "etc"
+      },
       {
         "title": "[뷰티&패션] 신성통상, 탑텐키즈 체험존 갖춘 청주점 개점…한섬, 메종...",
         "link": "http://www.dailypop.kr/news/articleView.html?idxno=105998",
@@ -344,9 +351,9 @@
         "category": "etc"
       },
       {
-        "title": "최혜진과 만난 크랙앤칼골프, 팬사인회 마무리",
-        "link": "https://www.fashionbiz.co.kr/article/231948",
-        "source": "fashionbiz.co.kr",
+        "title": "크랙앤칼 골프, 최혜진 프로 팬사인회 성료",
+        "link": "https://www.handmk.com/news/articleView.html?idxno=46171",
+        "source": "handmk.com",
         "pubDate": "Fri, 18 Dec 2026 11:00:00 +0900",
         "category": "etc"
       },
@@ -361,13 +368,6 @@
         "title": "팝아트와 골프의 만남 '크랙앤칼 골프', 후원선수 LPGA 최혜진 프로 팬사...",
         "link": "http://www.sisunnews.co.kr/news/articleView.html?idxno=251864",
         "source": "sisunnews.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 11:00:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "크랙앤칼 골프, 최혜진 프로 팬사인회 성료",
-        "link": "https://www.handmk.com/news/articleView.html?idxno=46171",
-        "source": "handmk.com",
         "pubDate": "Fri, 18 Dec 2026 11:00:00 +0900",
         "category": "etc"
       }
@@ -418,6 +418,13 @@
     ],
     "hd-cheonho": [
       {
+        "title": "[이벤트 소식] 퀸잇 연말 할인부터 CGV 용산 제야 농구 생중계, CJ ONE '20...",
+        "link": "http://www.dailypop.kr/news/articleView.html?idxno=106004",
+        "source": "dailypop.kr",
+        "pubDate": "Sat, 19 Dec 2026 11:06:00 +0900",
+        "category": "sale"
+      },
+      {
         "title": "현대백화점그룹, 천호점서 '산타스 홀리데이' 진행·온라인몰서 '홀리데...",
         "link": "https://www.wsobi.com/news/articleView.html?idxno=400674",
         "source": "wsobi.com",
@@ -451,16 +458,16 @@
         "source": "businessplus.kr",
         "pubDate": "Fri, 18 Dec 2026 16:12:00 +0900",
         "category": "etc"
-      },
-      {
-        "title": "현대백화점 천호점, 연말 '따뜻한 휴식' 행사…웰니스 체험·이글루 휴...",
-        "link": "https://www.tournews21.com/news/articleView.html?idxno=150755",
-        "source": "tournews21.com",
-        "pubDate": "Fri, 18 Dec 2026 16:12:00 +0900",
-        "category": "etc"
       }
     ],
     "ss-bon": [
+      {
+        "title": "K백화점 100년…강남에 나타난 세계 최대 백화점",
+        "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/18/0029",
+        "source": "news.bizwatch.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900",
+        "category": "etc"
+      },
       {
         "title": "노르웨이 브랜드 UBR(우버), 현대백화점 압구정본점에서 윈터 스토어 오...",
         "link": "https://www.fashionbiz.co.kr/article/231990",
@@ -522,6 +529,27 @@
     ],
     "hd-sinchon": [
       {
+        "title": "[취재] '세븐나이츠 리버스', 신규 혼돈형 태오부터 월드 침공까지 온다",
+        "link": "https://game.donga.com/125688/",
+        "source": "game.donga.com",
+        "pubDate": "Sat, 19 Dec 2026 17:30:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "[취재] 소환 횟수만 약 120억 회, 숫자로 본 '세븐나이츠 리버스'의 2026...",
+        "link": "https://game.donga.com/125686/",
+        "source": "game.donga.com",
+        "pubDate": "Sat, 19 Dec 2026 15:44:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "[취재] '세븐나이츠 리버스' 영웅들과 함께하는 크리스마스, '성야의 연...",
+        "link": "https://game.donga.com/125680/",
+        "source": "game.donga.com",
+        "pubDate": "Sat, 19 Dec 2026 13:12:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "마포한강리버파크, 1월 9일 주택홍보관 새단장… 상수역 역세권 1,853세대...",
         "link": "https://www.nongup.net/news/articleView.html?idxno=34221",
         "source": "nongup.net",
@@ -540,27 +568,6 @@
         "link": "https://www.venturesquare.net/1138437/",
         "source": "venturesquare.net",
         "pubDate": "Fri, 18 Dec 2026 14:45:00 +0900",
-        "category": "popup"
-      },
-      {
-        "title": "마포한강리버파크, 상수역 인근 1,853세대 조성 추진",
-        "link": "http://www.hortitimes.com/news/articleView.html?idxno=34565",
-        "source": "hortitimes.com",
-        "pubDate": "Fri, 18 Dec 2026 13:10:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "마포한강리버파크, 오는 1월 9일 조합원 모집… 상수역 인근 1,853세대 조...",
-        "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93258",
-        "source": "woodkorea.co.kr",
-        "pubDate": "Thu, 17 Dec 2026 12:48:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "파세코 ‘스타더스트’, 롯데百 강남점 입점…프리미엄 주방후드 교체 ...",
-        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065571876030734",
-        "source": "megaeconomy.co.kr",
-        "pubDate": "Thu, 17 Dec 2026 09:26:00 +0900",
         "category": "popup"
       }
     ],
@@ -765,6 +772,27 @@
     ],
     "lt-jamsil": [
       {
+        "title": "'4조 경쟁' 밀린 롯데百…본점은 3위 탈환할까",
+        "link": "http://www.inews24.com/view/2039166",
+        "source": "inews24.com",
+        "pubDate": "Sun, 20 Dec 2026 07:01:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "K백화점 100년…강남에 나타난 세계 최대 백화점",
+        "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/18/0029",
+        "source": "news.bizwatch.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "[2026 결산-유통채널①] 대형마트 재편, 백화점 호황, 면세점 회복…오...",
+        "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330620",
+        "source": "pointdaily.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 10:06:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "'현빈 안경' 나인어코드, 도쿄·성수 팝업 흥행…하프커피 협업도 성과",
         "link": "https://isplus.com/article/view/isp202612180073",
         "source": "isplus.com",
@@ -784,27 +812,6 @@
         "source": "fnnews.com",
         "pubDate": "Fri, 18 Dec 2026 15:59:00 +0900",
         "category": "popup"
-      },
-      {
-        "title": "나인어코드, 글로벌 안경브랜드 육성사업 통해 국내외 소비자 접점 확대",
-        "link": "https://www.khan.co.kr/article/202612181552018",
-        "source": "khan.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 15:52:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "나인어코드, 팝업 4회 운영 후 판매량 두 자릿수 성장 기대",
-        "link": "https://www.newspim.com/news/view/20261218000937",
-        "source": "newspim.com",
-        "pubDate": "Fri, 18 Dec 2026 15:40:00 +0900",
-        "category": "popup"
-      },
-      {
-        "title": "나인어코드, 글로벌 안경브랜드 육성사업 성과… AI PICKS 체험 실적 목...",
-        "link": "https://www.etoday.co.kr/news/view/2662795",
-        "source": "etoday.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 15:36:00 +0900",
-        "category": "etc"
       }
     ],
     "hd-gardenfive": [
@@ -853,6 +860,13 @@
     ],
     "ikea-gangdong": [
       {
+        "title": "1500명 몰린 '이색 소개팅' 뭐길래…40대 솔로도 문의 폭주 [박수림의 요...",
+        "link": "https://www.hankyung.com/article/202612190405g",
+        "source": "hankyung.com",
+        "pubDate": "Sun, 20 Dec 2026 07:31:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "\"이제 직원 확인 없이 쟁반째 스캔 결제?\"… 이케아 코리아, 레스토랑 자...",
         "link": "https://www.woodkorea.co.kr/news/articleView.html?idxno=93305",
         "source": "woodkorea.co.kr",
@@ -885,13 +899,6 @@
         "link": "https://www.sportschosun.com/life/2026-12-16/202612160100095980007441",
         "source": "sportschosun.com",
         "pubDate": "Wed, 16 Dec 2026 15:00:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "이케아, 서울에 미래 리테일 실험 거점 세운다…“고객 가까이서 미래를...",
-        "link": "http://digitalchosun.dizzo.com/site/data/html_dir/2026/12/16/2026121680094.html",
-        "source": "digitalchosun.dizzo.com",
-        "pubDate": "Wed, 16 Dec 2026 14:26:00 +0900",
         "category": "etc"
       }
     ],
@@ -942,6 +949,13 @@
     ],
     "ov-seongsu": [
       {
+        "title": "먼작귀부터 산리오까지 유통가 점령한 캐릭터들[유통가 IP 전쟁①]",
+        "link": "https://www.newsis.com/view/NISX20261218_0003915623",
+        "source": "newsis.com",
+        "pubDate": "Sat, 19 Dec 2026 10:00:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "CJ올리브영, 美 델아모·블룸온서드 점장 채용 돌입…출점 준비 '착착'",
         "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896054",
         "source": "hansbiz.co.kr",
@@ -974,13 +988,6 @@
         "link": "http://www.biztribune.co.kr/news/articleView.html?idxno=364485",
         "source": "biztribune.co.kr",
         "pubDate": "Wed, 16 Dec 2026 20:10:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "올리브영, 국책은행과 손잡고 K뷰티 해외 진출 지원…상생금융 글로벌로...",
-        "link": "https://www.megaeconomy.co.kr/news/newsview.php?ncode=1065603994357027",
-        "source": "megaeconomy.co.kr",
-        "pubDate": "Wed, 16 Dec 2026 18:08:00 +0900",
         "category": "etc"
       }
     ],
@@ -1075,6 +1082,34 @@
     ],
     "lt-bonjeom": [
       {
+        "title": "'4조 경쟁' 밀린 롯데百…본점은 3위 탈환할까",
+        "link": "http://www.inews24.com/view/2039166",
+        "source": "inews24.com",
+        "pubDate": "Sun, 20 Dec 2026 07:01:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "동지에 팥죽만 먹나요? 서울 팥죽·팥 디저트 맛집 12곳",
+        "link": "https://www.harpersbazaar.co.kr/article/1914979",
+        "source": "harpersbazaar.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 20:58:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "하루 평균 114억원···신세계 강남점 '4조 시대' 연 정유경의 전략",
+        "link": "https://www.womaneconomy.co.kr/news/articleView.html?idxno=262523",
+        "source": "womaneconomy.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 17:34:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "K백화점 100년…강남에 나타난 세계 최대 백화점",
+        "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/18/0029",
+        "source": "news.bizwatch.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 13:00:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "피스피스스튜디오 마르디 메크르디, 성수 플래그십 스토어 홀리데이 단...",
         "link": "https://www.gosiweek.com/article/1065594394965697",
         "source": "gosiweek.com",
@@ -1086,34 +1121,6 @@
         "link": "https://www.handmk.com/news/articleView.html?idxno=46195",
         "source": "handmk.com",
         "pubDate": "Fri, 18 Dec 2026 15:28:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "피스피스스튜디오 마르디 메크르디, ‘2026 홀리데이 에디션’ 선보여",
-        "link": "http://www.beyondpost.co.kr/view.php?ud=2026121814433541109aeda69934_30",
-        "source": "beyondpost.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 15:14:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "피스피스스튜디오 마르디 메크르디, 연말 '2026 홀리데이 에디션' 전개",
-        "link": "https://www.businesskorea.co.kr/news/articleView.html?idxno=284165",
-        "source": "businesskorea.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 15:10:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "피스피스스튜디오 '마르디 메크르디', '2026 홀리데이 에디션' 출시",
-        "link": "http://www.bizwnews.com/news/articleView.html?idxno=155818",
-        "source": "bizwnews.com",
-        "pubDate": "Fri, 18 Dec 2026 15:08:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "피스피스스튜디오 마르디 메크르디, '2026 홀리데이 에디션' 출시… 성수...",
-        "link": "https://economist.co.kr/article/view/ecn202612180023",
-        "source": "economist.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 14:57:00 +0900",
         "category": "etc"
       }
     ],
@@ -1277,19 +1284,19 @@
         "source": "daily.hankooki.com",
         "pubDate": "Mon, 02 Nov 2026 11:46:00 +0900",
         "category": "etc"
-      },
-      {
-        "title": "[기획] 다이소, 글로벌 쇼핑 성지 '승승장구'",
-        "link": "https://www.kfenews.co.kr/news/articleView.html?idxno=666643",
-        "source": "kfenews.co.kr",
-        "pubDate": "Tue, 20 Oct 2026 19:20:00 +0900",
-        "category": "etc"
       }
     ],
     "daiso-gangnam": [],
     "daiso-hongdae": [],
     "daiso-seongsu": [],
     "hd-pangyo": [
+      {
+        "title": "판교에 현대만, 동탄에는 롯데만…백화점은 왜 한 곳에 하나씩 있을까 ...",
+        "link": "https://biz.heraldcorp.com/article/10974041?ref=naver",
+        "source": "biz.heraldcorp.com",
+        "pubDate": "Sat, 19 Dec 2026 11:12:00 +0900",
+        "category": "etc"
+      },
       {
         "title": "명품백 대신 아기띠?…590만원짜리 아기띠 뭐길래 [이혜리의 맘대로 산...",
         "link": "https://economist.co.kr/article/view/ecn202612160032",
@@ -1324,56 +1331,49 @@
         "source": "lawissue.co.kr",
         "pubDate": "Fri, 18 Dec 2026 18:30:00 +0900",
         "category": "etc"
-      },
-      {
-        "title": "알스퀘어 “온라인 쇼핑 비중 30% 육박…오프라인 유통시설 가치, 집객...",
-        "link": "https://byline.network/?p=9004111222632594",
-        "source": "byline.network",
-        "pubDate": "Fri, 18 Dec 2026 18:16:00 +0900",
-        "category": "etc"
       }
     ],
     "ss-hanam": [
+      {
+        "title": "포르쉐 축제에 1만5000명…아이돌 덕질 뺨치는 車 팬덤 시대",
+        "link": "https://www.joongang.co.kr/article/25489082",
+        "source": "joongang.co.kr",
+        "pubDate": "Sun, 20 Dec 2026 06:01:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "‘전기차 돌풍’ BYD, 크리스마스 스타필드서 팝업 스토어 운영",
+        "link": "https://www.metroseoul.co.kr/article/20261219500088",
+        "source": "metroseoul.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 17:36:00 +0900",
+        "category": "popup"
+      },
+      {
+        "title": "BYD코리아, 하남 스타필드서 크리스마스 빌리지 팝업 스토어 운영",
+        "link": "https://www.sportsworldi.com/newsView/20261219504975",
+        "source": "sportsworldi.com",
+        "pubDate": "Sat, 19 Dec 2026 14:31:00 +0900",
+        "category": "popup"
+      },
+      {
+        "title": "[패션·잡화 트렌드] 구찌, 새 브랜드 앰버서더에 배우 이영애 선정 外",
+        "link": "https://www.ibabynews.com/news/articleView.html?idxno=158548",
+        "source": "ibabynews.com",
+        "pubDate": "Sat, 19 Dec 2026 12:48:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "2030은 쇼핑몰, 40대부턴 병원…연령별 올해 가장 많이 찾은 곳은",
+        "link": "https://www.newsis.com/view/NISX20261218_0003915326",
+        "source": "newsis.com",
+        "pubDate": "Sat, 19 Dec 2026 10:00:00 +0900",
+        "category": "etc"
+      },
       {
         "title": "[수입차 Pick] BYD 하남, 지커 부산…연말 맞이 팝업스토어 운영",
         "link": "https://www.lcnews.co.kr/news/articleView.html?idxno=213350",
         "source": "lcnews.co.kr",
         "pubDate": "Sat, 19 Dec 2026 06:00:00 +0900",
-        "category": "popup"
-      },
-      {
-        "title": "BYD코리아, 스타필드 하남서 '크리스마스 빌리지' 팝업 운영",
-        "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506340",
-        "source": "enewstoday.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 21:59:00 +0900",
-        "category": "popup"
-      },
-      {
-        "title": "젠틀몬스터, 스타필드 하남점 리뉴얼… 체험 공간 확대",
-        "link": "http://www.hansbiz.co.kr/news/articleView.html?idxno=896148",
-        "source": "hansbiz.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 20:30:00 +0900",
-        "category": "open"
-      },
-      {
-        "title": "젠틀몬스터, AI 아이웨어 오프라인 공략 가속",
-        "link": "http://www.ktnews.com/news/articleView.html?idxno=151051",
-        "source": "ktnews.com",
-        "pubDate": "Fri, 18 Dec 2026 20:30:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "젠틀몬스터, 스타필드 하남점 새 단장…AI 아이웨어 체험 공간 마련",
-        "link": "https://www.lawissue.co.kr/view.php?ud=202612182008323414204ead0791_12",
-        "source": "lawissue.co.kr",
-        "pubDate": "Fri, 18 Dec 2026 20:10:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "BYD코리아, 크리스마스 팝업 개최…씨라이언 6·7 시승 기회 제공",
-        "link": "https://www.m-i.kr/news/articleView.html?idxno=2033073",
-        "source": "m-i.kr",
-        "pubDate": "Fri, 18 Dec 2026 19:54:00 +0900",
         "category": "popup"
       }
     ],
@@ -1423,6 +1423,13 @@
     ],
     "ss-south": [
       {
+        "title": "판교에 현대만, 동탄에는 롯데만…백화점은 왜 한 곳에 하나씩 있을까 ...",
+        "link": "https://biz.heraldcorp.com/article/10974041?ref=naver",
+        "source": "biz.heraldcorp.com",
+        "pubDate": "Sat, 19 Dec 2026 11:12:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "베어블리, 신세계 사우스시티서 레일큐브 팝업 운영… 체험 공간 마련",
         "link": "https://edu.donga.com/news/articleView.html?idxno=114455",
         "source": "edu.donga.com",
@@ -1434,6 +1441,13 @@
         "link": "https://www.mk.co.kr/article/12227230",
         "source": "mk.co.kr",
         "pubDate": "Sun, 06 Dec 2026 17:20:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "신세계백화점, 내달 6일까지 '강원 겨울 미식 유람' 기획전",
+        "link": "https://www.yna.co.kr/view/AKR20261127135700030?input=1195m",
+        "source": "yna.co.kr",
+        "pubDate": "Sun, 29 Nov 2026 06:00:00 +0900",
         "category": "etc"
       }
     ],
@@ -1645,11 +1659,11 @@
         "category": "popup"
       },
       {
-        "title": "위니비니, 크리스마스·연말 맞아 팝업 행사 및 고객 혜택 확대",
-        "link": "http://www.segyebiz.com/newsView/20261202511667?OutUrl=naver",
-        "source": "segyebiz.com",
+        "title": "위니비니, 연말 시즌 맞아 젤리·캔디 할인 프로모션 진행",
+        "link": "https://www.lawissue.co.kr/view.php?ud=2026120213460920839aeda69934_12",
+        "source": "lawissue.co.kr",
         "pubDate": "Fri, 04 Dec 2026 09:02:00 +0900",
-        "category": "popup"
+        "category": "sale"
       },
       {
         "title": "위니비니, 크리스마스 시즌 프로모션 전개...팝업스토어별 이벤트 마련",
@@ -1892,6 +1906,13 @@
     ],
     "lt-jungdong": [
       {
+        "title": "부천시, 시민·기업·봉사단체 손잡고 사랑의 선물꾸러미 220상자 전달",
+        "link": "https://www.viva100.com/article/20261219500121",
+        "source": "viva100.com",
+        "pubDate": "Sat, 19 Dec 2026 13:14:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "부천시, 기업·봉사단체 손잡고 취약계층 겨울나기 지원",
         "link": "http://www.newstown.co.kr/news/articleView.html?idxno=726114",
         "source": "newstown.co.kr",
@@ -1924,13 +1945,6 @@
         "link": "https://www.m-i.kr/news/articleView.html?idxno=2023095",
         "source": "m-i.kr",
         "pubDate": "Wed, 25 Nov 2026 10:58:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "[현장에서] 부천시 계남로 242번길 이면도로 주차...대책없이 과도한 단...",
-        "link": "https://www.kgnews.co.kr/news/article.html?no=920526",
-        "source": "kgnews.co.kr",
-        "pubDate": "Sun, 22 Nov 2026 15:42:00 +0900",
         "category": "etc"
       }
     ],
@@ -2192,9 +2206,9 @@
         "category": "etc"
       },
       {
-        "title": "지붕 위 16m 산타…신세계 아울렛은 왜 '산타'를 택했나",
-        "link": "https://news.bizwatch.co.kr/article/consumer/2026/12/05/0001",
-        "source": "news.bizwatch.co.kr",
+        "title": "[현장]5층 높이 산타가 반겨줘…시흥 프리미엄 아울렛에 찾아온 겨울",
+        "link": "https://www.newsis.com/view/NISX20261206_0003897544",
+        "source": "newsis.com",
         "pubDate": "Mon, 07 Dec 2026 06:00:00 +0900",
         "category": "etc"
       }
@@ -2320,6 +2334,13 @@
     ],
     "lt-dongtan": [
       {
+        "title": "판교에 현대만, 동탄에는 롯데만…백화점은 왜 한 곳에 하나씩 있을까 ...",
+        "link": "https://biz.heraldcorp.com/article/10974041?ref=naver",
+        "source": "biz.heraldcorp.com",
+        "pubDate": "Sat, 19 Dec 2026 11:12:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "지커 딜러 에이치모빌리티지케이, 수도권 남부 고객 접점 넓힌다",
         "link": "http://www.enewstoday.co.kr/news/articleView.html?idxno=2506277",
         "source": "enewstoday.co.kr",
@@ -2353,16 +2374,16 @@
         "source": "vegannews.co.kr",
         "pubDate": "Fri, 18 Dec 2026 15:50:00 +0900",
         "category": "etc"
-      },
-      {
-        "title": "농식품 벤처기업, 상생협력으로 시장 넓히다",
-        "link": "https://www.farmnmarket.com/news/article.html?no=29125",
-        "source": "farmnmarket.com",
-        "pubDate": "Fri, 18 Dec 2026 13:30:00 +0900",
-        "category": "etc"
       }
     ],
     "sf-anseong": [
+      {
+        "title": "[반려동물] \"밥도 커피도 함께\"…펫 동반 음식점 9개월 만에 10배 급증",
+        "link": "https://www.yna.co.kr/view/AKR20261219048500030?input=1195m",
+        "source": "yna.co.kr",
+        "pubDate": "Sun, 20 Dec 2026 06:35:00 +0900",
+        "category": "etc"
+      },
       {
         "title": "시마스시, 연말 ‘시마짱 핫팩’ 증정…5만원 이상 식사 고객 대상",
         "link": "http://www.thevaluenews.co.kr/news/view.php?idx=204546",
@@ -2396,13 +2417,6 @@
         "link": "https://www.lawissue.co.kr/view.php?ud=202612171731044251204ead0791_12",
         "source": "lawissue.co.kr",
         "pubDate": "Thu, 17 Dec 2026 17:32:00 +0900",
-        "category": "popup"
-      },
-      {
-        "title": "옷 사고 게임도 즐긴다…탑텐키즈, 체험형 매장 확대",
-        "link": "https://www.seoul.co.kr/news/economy/2026/12/17/20261217500303?wlog_tag3=naver",
-        "source": "seoul.co.kr",
-        "pubDate": "Thu, 17 Dec 2026 16:43:00 +0900",
         "category": "popup"
       }
     ],
@@ -3140,6 +3154,13 @@
     ],
     "ga-centercity": [
       {
+        "title": "갤러리아 센터시티, ‘대테러 업무 유공’ 국무조정실장 표창",
+        "link": "https://www.seoul.co.kr/news/economy/distribution/2026/12/19/20261219500027?wlog_tag3=naver",
+        "source": "seoul.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 17:04:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "갤러리아 센터시티 ‘고객 감사 프로모션’ 진행",
         "link": "https://www.seoul.co.kr/news/economy/2026/12/13/20261213500006?wlog_tag3=naver",
         "source": "seoul.co.kr",
@@ -3173,13 +3194,6 @@
         "source": "daejonilbo.com",
         "pubDate": "Fri, 11 Dec 2026 16:56:00 +0900",
         "category": "sale"
-      },
-      {
-        "title": "갤러리아 센터시티, 연말 고객 감사 행사⋯쇼핑 혜택 풍성",
-        "link": "https://www.dynews.co.kr/news/articleView.html?idxno=878074",
-        "source": "dynews.co.kr",
-        "pubDate": "Fri, 11 Dec 2026 16:16:00 +0900",
-        "category": "gift"
       }
     ],
     "ak-sejong": [
@@ -3192,6 +3206,20 @@
       }
     ],
     "hd-daegu": [
+      {
+        "title": "대구서 서울까지 10일간 걷는다…TK 정치권·시민들 조희대 탄핵 반대 행...",
+        "link": "https://www.idaegu.com/news/articleView.html?idxno=667808",
+        "source": "idaegu.com",
+        "pubDate": "Sat, 19 Dec 2026 11:50:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "장동혁, 대구서 국토대장정 동참…“발걸음으로 대법원장 탄핵 규탄”",
+        "link": "https://www.kbmaeil.com/article/20261219500072",
+        "source": "kbmaeil.com",
+        "pubDate": "Sat, 19 Dec 2026 11:16:00 +0900",
+        "category": "etc"
+      },
       {
         "title": "DIMF가 발굴한 뮤지컬스타 이동규…뮤지컬 넘어 트로트 무대에 도전",
         "link": "https://www.imaeil.com/page/view/2026121811114494584",
@@ -3218,20 +3246,6 @@
         "link": "http://www.finomy.com/news/articleView.html?idxno=270346",
         "source": "finomy.com",
         "pubDate": "Thu, 17 Dec 2026 17:46:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "옷에 이어 화장품까지…K뷰티서 성장동력 찾는 패션업계",
-        "link": "https://www.ajunews.com/view/20261216145405455",
-        "source": "ajunews.com",
-        "pubDate": "Thu, 17 Dec 2026 17:44:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "프렌치 시크가 반한 서울의 안목…\"한국 읽어야 다음 세대가 보이죠\"",
-        "link": "https://www.hankyung.com/article/2026121770471",
-        "source": "hankyung.com",
-        "pubDate": "Thu, 17 Dec 2026 17:08:00 +0900",
         "category": "etc"
       }
     ],
@@ -3262,13 +3276,6 @@
         "link": "https://www.sedaily.com/article/20128238?ref=naver",
         "source": "sedaily.com",
         "pubDate": "Fri, 18 Dec 2026 06:59:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "\"정유경 매직 통했다\"…신세계 강남, 연매출 4조로 글로벌 톱티어 '우뚝...",
-        "link": "https://www.edaily.co.kr/News/Read?newsId=04129526645679504&mediaCodeNo=257&utm_source=naver&utm_medium=referral&utm_campaign=news_syndication&utm_content=original_article",
-        "source": "edaily.co.kr",
-        "pubDate": "Thu, 17 Dec 2026 17:20:00 +0900",
         "category": "etc"
       }
     ],
@@ -3453,6 +3460,13 @@
     "ikea-daegu": [],
     "sfm-gyeongsan": [
       {
+        "title": "[반려동물] \"밥도 커피도 함께\"…펫 동반 음식점 9개월 만에 10배 급증",
+        "link": "https://www.yna.co.kr/view/AKR20261219048500030?input=1195m",
+        "source": "yna.co.kr",
+        "pubDate": "Sun, 20 Dec 2026 06:35:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "12/19~ 12/20이마트·홈플러스·롯데마트·코스트코, 휴무일·영업시간.....",
         "link": "http://www.newskr.kr/news/articleView.html?idxno=109045",
         "source": "newskr.kr",
@@ -3485,13 +3499,6 @@
         "link": "http://www.newskr.kr/news/articleView.html?idxno=108803",
         "source": "newskr.kr",
         "pubDate": "Sat, 12 Dec 2026 00:06:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "[현장]매드포갈릭, 특별한 날 외식문화 '일상 속으로, 스며들다'",
-        "link": "http://www.finomy.com/news/articleView.html?idxno=269252",
-        "source": "finomy.com",
-        "pubDate": "Tue, 08 Dec 2026 16:22:00 +0900",
         "category": "etc"
       }
     ],
@@ -3629,6 +3636,20 @@
     ],
     "ss-centum": [
       {
+        "title": "'4조 경쟁' 밀린 롯데百…본점은 3위 탈환할까",
+        "link": "http://www.inews24.com/view/2039166",
+        "source": "inews24.com",
+        "pubDate": "Sun, 20 Dec 2026 07:01:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "물러설 곳 없는 김연경, 베일 싸인 신생 프로구단에 고심 커‥상대 분석...",
+        "link": "https://www.newsen.com/news_view.php?uid=202612190904371210",
+        "source": "newsen.com",
+        "pubDate": "Sat, 19 Dec 2026 09:35:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "베어블리 '레일큐브', 1차 팝업 호응에 신세계 센텀시티점서 연말 앙코...",
         "link": "https://kids.donga.com/news/articleView.html?idxno=170613",
         "source": "kids.donga.com",
@@ -3655,23 +3676,23 @@
         "source": "hankyung.com",
         "pubDate": "Thu, 17 Dec 2026 17:08:00 +0900",
         "category": "etc"
-      },
-      {
-        "title": "신세계 강남점, 3년 만에 매출 1조원 더했다... 연간 4조 돌파",
-        "link": "https://www.meconomynews.com/news/articleView.html?idxno=205013",
-        "source": "meconomynews.com",
-        "pubDate": "Thu, 17 Dec 2026 16:52:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "신세계 강남점, 국내 백화점 첫 '연매출 4조' 시대... \"글로벌 최상위권...",
-        "link": "https://www.lawtv.kr/news/articleView.html?idxno=61752",
-        "source": "lawtv.kr",
-        "pubDate": "Thu, 17 Dec 2026 15:02:00 +0900",
-        "category": "etc"
       }
     ],
     "lt-centum": [
+      {
+        "title": "'4조 경쟁' 밀린 롯데百…본점은 3위 탈환할까",
+        "link": "http://www.inews24.com/view/2039166",
+        "source": "inews24.com",
+        "pubDate": "Sun, 20 Dec 2026 07:01:00 +0900",
+        "category": "etc"
+      },
+      {
+        "title": "[2026 결산-유통채널①] 대형마트 재편, 백화점 호황, 면세점 회복…오...",
+        "link": "https://www.pointdaily.co.kr/news/articleView.html?idxno=330620",
+        "source": "pointdaily.co.kr",
+        "pubDate": "Sat, 19 Dec 2026 10:06:00 +0900",
+        "category": "etc"
+      },
       {
         "title": "백화점 연말 실적 경쟁 본격화···핵심 점포 중심으로 투자 재편",
         "link": "https://www.seoulfn.com/news/articleView.html?idxno=645990",
@@ -3731,15 +3752,15 @@
         "category": "etc"
       },
       {
-        "title": "10m 대형 산타 눈길…크리스마스 분위기 가득",
-        "link": "https://www.news1.kr/photos/8248125",
+        "title": "아울렛에 등장한 10m 산타…성큼 다가온 크리스마스",
+        "link": "https://www.news1.kr/photos/8248112",
         "source": "news1.kr",
         "pubDate": "Fri, 04 Dec 2026 12:56:00 +0900",
         "category": "etc"
       },
       {
-        "title": "10m 대형 산타 눈길…크리스마스 분위기 가득",
-        "link": "https://www.news1.kr/photos/8248119",
+        "title": "아울렛에 등장한 10m 산타…성큼 다가온 크리스마스",
+        "link": "https://www.news1.kr/photos/8248111",
         "source": "news1.kr",
         "pubDate": "Fri, 04 Dec 2026 12:56:00 +0900",
         "category": "etc"
@@ -3925,6 +3946,13 @@
     "ss-masan": [],
     "lt-changwon": [
       {
+        "title": "창원중부경찰서, 상남동·귀산동 상습 교통정체 개선 추진",
+        "link": "https://www.ppss.kr/news/articleView.html?idxno=327612",
+        "source": "ppss.kr",
+        "pubDate": "Sun, 20 Dec 2026 08:39:00 +0900",
+        "category": "etc"
+      },
+      {
         "title": "무신사, 가산동 출점 눈앞…서울 서남권 공략 본격화",
         "link": "https://www.goodkyung.com/news/articleView.html?idxno=294632",
         "source": "goodkyung.com",
@@ -3958,17 +3986,17 @@
         "source": "itbiznews.com",
         "pubDate": "Fri, 11 Dec 2026 16:36:00 +0900",
         "category": "popup"
-      },
-      {
-        "title": "패딩 대신 반팔…따뜻한 겨울에 유통가도 당황",
-        "link": "https://www.idomin.com/news/articleView.html?idxno=2021944",
-        "source": "idomin.com",
-        "pubDate": "Thu, 10 Dec 2026 13:56:00 +0900",
-        "category": "etc"
       }
     ],
     "ss-gimhae": [],
     "lt-gimhae-o": [
+      {
+        "title": "2030은 쇼핑몰, 40대부턴 병원…연령별 올해 가장 많이 찾은 곳은",
+        "link": "https://www.newsis.com/view/NISX20261218_0003915326",
+        "source": "newsis.com",
+        "pubDate": "Sat, 19 Dec 2026 10:00:00 +0900",
+        "category": "etc"
+      },
       {
         "title": "반값에 팝업까지… 유통가 연말 승부수 통할까",
         "link": "https://www.knnews.co.kr/news/articleView.php?idxno=1556603",
@@ -4002,13 +4030,6 @@
         "link": "https://www.maniareport.com/view.php?ud=20261114215719297431792476ff_19",
         "source": "maniareport.com",
         "pubDate": "Sat, 14 Nov 2026 21:59:00 +0900",
-        "category": "etc"
-      },
-      {
-        "title": "[MT포토] 박혜준-현세린, 김해 행사관계자들과 함께",
-        "link": "https://www.maniareport.com/view.php?ud=20261114215622351431792476ff_19",
-        "source": "maniareport.com",
-        "pubDate": "Sat, 14 Nov 2026 21:58:00 +0900",
         "category": "etc"
       }
     ],
